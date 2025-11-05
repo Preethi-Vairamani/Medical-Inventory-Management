@@ -27,3 +27,20 @@ Project Flow:
               Milestone 15 : Reports
               Milestone 16 : Dashboards
               Milestone 17 : Conclusion
+
+
+What you'll learn: 
+
+Real Time Salesforce Project 
+Object & their relationship in Salesforce
+Page Layout 
+Validation Rules
+Compact Layouts
+Profiles
+Roles
+Users
+Permission Sets
+Triggers
+Flows
+Reports
+Dashboards
